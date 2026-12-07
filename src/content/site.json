@@ -1,0 +1,239 @@
+{
+  "brand": {
+    "name": "Divorce Starter",
+    "tagline": "Legal paperwork, made simple.",
+    "logo": "/brand/logo.png",
+    "phone": "(800) 555-0142",
+    "email": "hello@divorcestarter.com",
+    "address": "450 Lexington Avenue, Suite 2900, New York, NY 10022",
+    "hours": "Mon–Fri, 9:00 AM – 6:00 PM ET",
+    "facebook": "",
+    "instagram": "",
+    "twitter": "",
+    "linkedin": ""
+  },
+  "hero": {
+    "eyebrow": "Divorce · Immigration · Bankruptcy",
+    "title": "A fresh start begins with",
+    "titleAccent": "the right paperwork.",
+    "description": "Divorce Starter prepares court-ready divorce, immigration and bankruptcy documents for you — checked for accuracy, explained in plain English and ready to file. All online, with support at every step.",
+    "primaryCta": {
+      "label": "Start my paperwork",
+      "href": "/contact"
+    },
+    "secondaryCta": {
+      "label": "Explore our services",
+      "href": "#services"
+    },
+    "image": "/images/hero-main.webp",
+    "imageAlt": "Document specialists helping clients prepare legal paperwork on laptops",
+    "badges": ["Court-ready forms", "Plain-English guidance", "100% online"]
+  },
+  "stats": [
+    { "value": "3", "label": "Services in one place" },
+    { "value": "100%", "label": "Online, start to finish" },
+    { "value": "1:1", "label": "Support from a real specialist" },
+    { "value": "1", "label": "Flat price, no hourly billing" }
+  ],
+  "steps": {
+    "title": "How it works",
+    "description": "Three simple steps between you and a finished filing.",
+    "image": "/images/hero-celebrate.webp",
+    "imageAlt": "Clients celebrating after finishing their paperwork",
+    "items": [
+      {
+        "icon": "clipboard-list",
+        "title": "Tell us about your situation",
+        "description": "Answer a short guided questionnaire about your case. No legal jargon, just clear questions you can answer at your own pace."
+      },
+      {
+        "icon": "file-pen",
+        "title": "We prepare your documents",
+        "description": "A document specialist prepares every form for your state and county, then checks the whole package for completeness."
+      },
+      {
+        "icon": "badge-check",
+        "title": "Review, sign and file",
+        "description": "Get simple signing and filing instructions. We stay available until your paperwork is submitted."
+      }
+    ]
+  },
+  "whyUs": {
+    "title": "Why people choose Divorce Starter",
+    "description": "Plain-language help with the paperwork, so you can move forward with confidence.",
+    "items": [
+      {
+        "icon": "wallet",
+        "title": "Transparent, flat pricing",
+        "description": "One clear price per service. You know the cost before you start, with nothing added later."
+      },
+      {
+        "icon": "file-text",
+        "title": "Court-ready documents",
+        "description": "Every form is prepared for your state and county and checked for completeness before it reaches you."
+      },
+      {
+        "icon": "users",
+        "title": "Real people, one message away",
+        "description": "Talk to a document specialist by phone, email or chat whenever a question comes up."
+      },
+      {
+        "icon": "lock",
+        "title": "Your information stays private",
+        "description": "Your details are encrypted in transit and at rest, and are never sold or shared."
+      },
+      {
+        "icon": "clock",
+        "title": "Move at your own pace",
+        "description": "Save your progress and come back any time. Most clients finish their questionnaire in under an hour."
+      },
+      {
+        "icon": "heart-handshake",
+        "title": "Support without the judgment",
+        "description": "Divorce, immigration and bankruptcy are stressful. We keep things calm, clear and kind."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What our clients say",
+    "description": "How clients describe working with Divorce Starter.",
+    "items": [
+      {
+        "quote": "I was dreading the paperwork for months. Divorce Starter had every form ready for my county in a week, with instructions I could actually follow.",
+        "name": "Melissa R.",
+        "location": "Tampa, FL",
+        "service": "Divorce",
+        "avatar": "/images/people/1.webp",
+        "rating": 5
+      },
+      {
+        "quote": "Filing for my wife's green card felt overwhelming until someone walked me through it. Every question got a clear, patient answer.",
+        "name": "Daniel O.",
+        "location": "Houston, TX",
+        "service": "Immigration",
+        "avatar": "/images/people/2.webp",
+        "rating": 5
+      },
+      {
+        "quote": "They explained Chapter 7 in plain English and prepared everything the court asked for. Finally filing was a huge relief.",
+        "name": "Angela M.",
+        "location": "Columbus, OH",
+        "service": "Bankruptcy",
+        "avatar": "/images/people/3.webp",
+        "rating": 5
+      },
+      {
+        "quote": "Flat pricing, no surprises, and a real person picked up the phone each time I called. I recommend them to anyone who asks.",
+        "name": "Robert K.",
+        "location": "Phoenix, AZ",
+        "service": "Divorce",
+        "avatar": "/images/people/4.webp",
+        "rating": 5
+      },
+      {
+        "quote": "I could work on my forms late at night after the kids were asleep. Saving my progress and coming back made all the difference.",
+        "name": "Carmen S.",
+        "location": "San Diego, CA",
+        "service": "Immigration",
+        "avatar": "/images/people/5.webp",
+        "rating": 5
+      },
+      {
+        "quote": "The checklist told me exactly which documents to gather. Nothing came back for a missing signature.",
+        "name": "Marcus T.",
+        "location": "Atlanta, GA",
+        "service": "Bankruptcy",
+        "avatar": "/images/people/6.webp",
+        "rating": 5
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "description": "Everything you need to know before you start.",
+    "items": [
+      {
+        "question": "Is Divorce Starter a law firm?",
+        "answer": "No. Divorce Starter is a self-help legal document preparation service. We are not attorneys and cannot give legal advice or represent you in court. We prepare your forms accurately, explain the filing process and stay available for questions about the paperwork. If your situation needs legal advice, we will tell you and help you find an attorney."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "Each service has one flat price that you see before you start, with no hourly billing and no surprise add-ons. Visit a service page for current pricing, or send us a message and we will confirm the total for your situation in writing."
+      },
+      {
+        "question": "How long does the process take?",
+        "answer": "Most clients finish the questionnaire in under an hour. We then prepare and check your documents, usually within a week. Court and agency timelines vary by state and county, and we will give you a realistic estimate for your location before you start."
+      },
+      {
+        "question": "Is my information kept private?",
+        "answer": "Yes. Your information is encrypted in transit and at rest, access is limited to the specialists working on your file, and we never sell or share your personal details."
+      },
+      {
+        "question": "What if I get stuck or have a question?",
+        "answer": "You can reach a document specialist by phone, email or chat during business hours. We stay with you until your paperwork is filed, and we answer questions about the forms in plain language."
+      },
+      {
+        "question": "Do you serve my state or county?",
+        "answer": "We prepare documents for all 50 states and tailor every form to the county where you will file. If your county has unusual local rules, we confirm the requirements before your documents are finalized."
+      },
+      {
+        "question": "Can I make changes after my documents are prepared?",
+        "answer": "Yes. Every package includes a review period in which we correct or update your documents at no extra charge. Later revisions are available for a small flat fee."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to move forward?",
+    "description": "Tell us what you need and a document specialist will reply within one business day with next steps and a flat price.",
+    "buttonLabel": "Start my paperwork",
+    "buttonHref": "/contact",
+    "note": "No obligation. Free consultation."
+  },
+  "about": {
+    "title": "A simpler way to handle",
+    "titleAccent": "life's paperwork.",
+    "intro": "Divorce Starter was started with one belief: people going through a major life change deserve a calm, affordable and honest way to get their paperwork done. We are a self-help legal document preparation service helping with Divorce, Immigration and Bankruptcy.",
+    "image": "/images/about/office.webp",
+    "imageAlt": "A bright, welcoming consultation room",
+    "missionTitle": "Our mission",
+    "mission": "To make the paperwork of life's biggest transitions clear, affordable and free of surprises. We combine experienced document specialists, state-specific know-how and plain-English guidance so you always know what comes next. We are not a law firm and do not give legal advice, but we make sure every form you file is complete, correct and ready for the clerk's window.",
+    "secondaryImage": "/images/about/handshake.webp",
+    "secondaryImageAlt": "A handshake between a client and a document specialist",
+    "valuesTitle": "What we stand for",
+    "values": [
+      {
+        "icon": "scale",
+        "title": "Honesty first",
+        "description": "If your case needs an attorney, we say so, even when it costs us a sale."
+      },
+      {
+        "icon": "leaf",
+        "title": "A fresh start",
+        "description": "We treat every file as the beginning of something better, not just a stack of forms."
+      },
+      {
+        "icon": "badge-check",
+        "title": "Accuracy, every time",
+        "description": "Every document is checked against current state and county requirements before it leaves our desk."
+      },
+      {
+        "icon": "heart-handshake",
+        "title": "Kind, patient support",
+        "description": "No jargon, no judgment. Just clear answers when you need them."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Tell us what you need",
+    "description": "Fill in the form and a document specialist will get back to you within one business day. Prefer to talk? Call us, we answer.",
+    "responseTime": "We reply within one business day."
+  },
+  "seo": {
+    "title": "Divorce Starter — Divorce, Immigration & Bankruptcy Document Preparation",
+    "description": "Court-ready divorce, immigration and bankruptcy documents prepared for you. Flat pricing, plain-English guidance and support until you file. 100% online.",
+    "ogImage": "/og.png"
+  },
+  "legal": {
+    "disclaimer": "Divorce Starter is a self-help legal document preparation service and is not a law firm. We are not attorneys and do not provide legal advice, represent clients in court, or act as your attorney. Information on this website is general and may not apply to your situation. If you need legal advice, please consult a licensed attorney in your state."
+  }
+}

@@ -1,0 +1,207 @@
+[
+  {
+    "slug": "divorce",
+    "title": "Divorce",
+    "tagline": "Uncontested divorce paperwork, handled from start to filing.",
+    "summary": "Complete, court-ready divorce documents for your state and county, prepared for you and explained in plain English.",
+    "description": "## Divorce paperwork without the guesswork\n\nAn uncontested divorce should not feel like a second job. Yet most people spend weeks trying to figure out which forms their county uses, how to describe their property, and what the clerk will reject. Divorce Starter takes that weight off your shoulders.\n\nA document specialist prepares every form for the state and county where you will file, including your marital settlement agreement and, when children are involved, the parenting plan and support worksheets. Nothing is sent to you until it has been checked against current local requirements.\n\n## What is included\n\n- Petition or complaint for dissolution of marriage\n- Marital settlement agreement\n- Parenting plan, custody and child support forms (when needed)\n- Financial affidavits and property schedules\n- Waivers, summons and service documents required in your state\n- Step-by-step signing and filing instructions\n\n## Who this is for\n\nDivorce preparation works best when both spouses agree on how to divide property and debts and, if you have children, on custody and support. If you and your spouse are on the same page, this is usually the fastest and least expensive way to file.\n\n> We are not a law firm and cannot give legal advice. If your case involves disagreement about assets, custody or support, we will tell you honestly that you should speak with a licensed attorney.",
+    "price": "From $299",
+    "timeline": "Ready in 3–5 business days",
+    "image": "/images/services/divorce.webp",
+    "imageAlt": "A document specialist signing court forms",
+    "icon": "file-text",
+    "accent": "navy",
+    "features": [
+      "All state and county forms prepared for you",
+      "Marital settlement agreement drafted from your answers",
+      "Parenting plan and support forms when children are involved",
+      "Step-by-step filing instructions for your clerk's office",
+      "Unlimited revisions during your review period",
+      "Support by phone, email and chat until you file"
+    ],
+    "steps": [
+      {
+        "title": "Guided questionnaire",
+        "description": "Answer plain-English questions about your marriage, property and children online. Save your progress and return any time."
+      },
+      {
+        "title": "We prepare and check your forms",
+        "description": "A specialist prepares every form for your state and county, including your settlement agreement, and double-checks the package for completeness."
+      },
+      {
+        "title": "You review, sign and file",
+        "description": "Receive your documents with simple signing and filing instructions. We stay available until the court accepts your filing."
+      }
+    ],
+    "requirements": [
+      "Marriage certificate",
+      "Both spouses' full legal names, addresses and dates of birth",
+      "Date of separation",
+      "List of shared property, vehicles, accounts and debts",
+      "Children's names, dates of birth and the agreed custody and support arrangement",
+      "Both spouses' income information"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between contested and uncontested divorce?",
+        "answer": "In an uncontested divorce both spouses agree on how to divide property and debts and, if there are children, on custody and support, so the court can approve the agreement without a trial. A contested divorce means at least one issue is in dispute and usually involves attorneys. Divorce Starter prepares paperwork for uncontested cases."
+      },
+      {
+        "question": "Do both spouses have to sign?",
+        "answer": "In most states the filing spouse signs the petition and the other spouse signs a response or a waiver of service. Your document specialist will explain exactly what applies in your state."
+      },
+      {
+        "question": "Can I use this service if we have children?",
+        "answer": "Yes. We prepare the custody, visitation and support forms your state requires, together with a parenting plan based on the arrangement you and your spouse have agreed on."
+      },
+      {
+        "question": "What if my spouse will not cooperate?",
+        "answer": "If your spouse refuses to sign or disagrees on key issues, your case becomes contested. We will explain your options, and if you need legal advice we will tell you to consult a licensed attorney."
+      },
+      {
+        "question": "Are there court fees on top of your price?",
+        "answer": "Yes. The court charges its own filing fee, which varies by county. Fee waivers are available in many counties for those who qualify, and we include the waiver forms on request."
+      }
+    ],
+    "isActive": true,
+    "sortOrder": 1,
+    "metaDescription": "Court-ready uncontested divorce documents prepared for your state and county. Flat pricing, plain-English guidance and support until you file."
+  },
+  {
+    "slug": "immigration",
+    "title": "Immigration",
+    "tagline": "Family petitions, green cards and citizenship paperwork, done right the first time.",
+    "summary": "USCIS forms prepared and organized so your family petition, adjustment of status or naturalization package is complete before you mail it.",
+    "description": "## Immigration forms, prepared with care\n\nA single missing document or an unanswered question can add months to an immigration case. Divorce Starter prepares your USCIS paperwork so the package you submit is complete, consistent and easy for an officer to review.\n\nWe help with family-based petitions (Form I-130), adjustment of status applications (Form I-485), applications for naturalization (Form N-400) and the supporting documents that go with them. You get a personalized checklist that tells you exactly what evidence to gather for your situation.\n\n## What is included\n\n- Every form typed, checked and organized in USCIS order\n- Personalized evidence checklist for your specific case\n- Affidavit of Support preparation where it is required\n- Guidance on translations and affidavits for foreign documents\n- Filing instructions for the correct USCIS lockbox or field office\n\n## Who this is for\n\nU.S. citizens and lawful permanent residents sponsoring a spouse, parent, child or sibling, people applying to adjust their status while in the United States, and permanent residents ready to apply for citizenship.\n\n> We are not a law firm and cannot give legal advice. Immigration cases with prior deportations, certain criminal history or complicated status issues should be reviewed by a licensed immigration attorney, and we will tell you when that is the case.",
+    "price": "From $399",
+    "timeline": "Ready in 3–7 business days",
+    "image": "/images/services/immigration.webp",
+    "imageAlt": "The Statue of Liberty against a blue sky",
+    "icon": "plane",
+    "accent": "sky",
+    "features": [
+      "Family petition (I-130), adjustment of status (I-485) and naturalization (N-400) packages",
+      "Every form typed, checked and organized in USCIS order",
+      "Personalized document checklist for your specific case",
+      "Translation and affidavit guidance for foreign documents",
+      "Affidavit of Support prepared where required",
+      "Support while you gather evidence and after you file"
+    ],
+    "steps": [
+      {
+        "title": "Tell us about your case",
+        "description": "Share who is sponsoring whom, the current immigration status and your timeline. We confirm which forms and evidence your case needs."
+      },
+      {
+        "title": "We prepare your forms and checklist",
+        "description": "A specialist completes every form from your answers and gives you a checklist of supporting documents tailored to your situation."
+      },
+      {
+        "title": "You assemble, sign and mail",
+        "description": "Gather your evidence, sign where indicated and mail the package to the correct address. We stay available for questions after you file."
+      }
+    ],
+    "requirements": [
+      "Passport, birth certificate and any prior immigration documents",
+      "Proof of the qualifying family relationship, such as a marriage or birth certificate",
+      "Sponsor's proof of U.S. citizenship or permanent resident status",
+      "Proof of residence and employment history for the last five years",
+      "Two passport-style photos",
+      "Affidavit of Support and the sponsor's tax returns, where required"
+    ],
+    "faqs": [
+      {
+        "question": "Which forms do you help with?",
+        "answer": "We prepare family petitions (I-130), adjustment of status applications (I-485), naturalization applications (N-400), work and travel permit applications (I-765 and I-131) and Affidavits of Support (I-864). If your case needs a form you do not see here, ask us and we will tell you whether we can help."
+      },
+      {
+        "question": "How long will my case take?",
+        "answer": "Processing times depend on the form, the USCIS office and your country of chargeability. We prepare your package within a week, but government processing can take many months. Always check the official USCIS processing times tool for the current estimate for your form and office."
+      },
+      {
+        "question": "Can you guarantee my application will be approved?",
+        "answer": "No one can guarantee an approval, and you should be careful about anyone who does. What we do guarantee is that your paperwork is complete, accurate and consistent with the evidence you provide."
+      },
+      {
+        "question": "Do I still need to attend a biometrics appointment?",
+        "answer": "Usually yes. Most applicants are scheduled for fingerprints, a photo and a signature at a USCIS Application Support Center. We explain what to bring and what to expect, and how to reschedule if you cannot attend."
+      },
+      {
+        "question": "Are government fees included in your price?",
+        "answer": "No. USCIS charges its own filing fees for each form. We give you the current fee amounts and a single check or money order summary so your package is not delayed for a payment error."
+      }
+    ],
+    "isActive": true,
+    "sortOrder": 2,
+    "metaDescription": "Family petitions, green card and citizenship paperwork prepared and checked by document specialists. Flat pricing and support from questionnaire to filing."
+  },
+  {
+    "slug": "bankruptcy",
+    "title": "Bankruptcy",
+    "tagline": "Chapter 7 and Chapter 13 paperwork prepared so you can file with confidence.",
+    "summary": "Complete consumer bankruptcy petition packages prepared from your financial information and organized for the court.",
+    "description": "## Bankruptcy paperwork, organized from day one\n\nA consumer bankruptcy filing is one of the most document-heavy processes in the legal system. A complete package can run to dozens of pages, schedules and statements, and the court expects every one of them to be accurate and consistent.\n\nDivorce Starter prepares your Chapter 7 or Chapter 13 paperwork from the financial information you provide: the petition, schedules of assets and debts, the statement of financial affairs, the means test forms and the creditor matrix. Everything is cross-checked so the numbers agree across the entire package.\n\n## What is included\n\n- Voluntary petition and all required schedules and statements\n- Means test forms (Form 122A or 122C)\n- Creditor matrix formatted for your court\n- Paystub and tax statement summaries\n- Checklist of the credit counseling and debtor education courses you must complete\n- Filing instructions for your local bankruptcy court\n\n## Who this is for\n\nIndividuals and married couples with credit card debt, medical bills, personal loans or a foreclosure who need a fresh financial start. Chapter 7 works for people who pass the means test; Chapter 13 works for people with regular income who need to catch up on a mortgage or keep property they would otherwise lose.\n\n> We are not a law firm and cannot give legal advice or tell you which chapter is right for you. Whether to file, and under which chapter, is a decision to make with a licensed attorney or an approved credit counseling agency.",
+    "price": "From $499",
+    "timeline": "Ready in 5–7 business days",
+    "image": "/images/services/bankruptcy.webp",
+    "imageAlt": "A small green plant growing from a pile of coins",
+    "icon": "wallet",
+    "accent": "sun",
+    "features": [
+      "Chapter 7 and Chapter 13 petition packages",
+      "All schedules, statements and means test forms",
+      "Creditor matrix formatted for your court",
+      "Credit reports reviewed and matched to your creditor list",
+      "Course and filing checklists so nothing is missed",
+      "Support until your case is filed and the meeting of creditors"
+    ],
+    "steps": [
+      {
+        "title": "Complete the credit counseling course",
+        "description": "Everyone who files must complete an approved credit counseling course within 180 days before filing. We point you to approved providers."
+      },
+      {
+        "title": "Share your financial picture",
+        "description": "Use our worksheet to list income, property, debts and recent transactions. We use your credit report to make sure no creditor is left out."
+      },
+      {
+        "title": "We prepare your complete package",
+        "description": "A specialist prepares and cross-checks every form, then sends you the package with signing and filing instructions for your local court."
+      }
+    ],
+    "requirements": [
+      "Photo ID and Social Security card or number",
+      "Pay stubs and income records for the last six months (or profit and loss statement if self-employed)",
+      "Federal and state tax returns for the last two years",
+      "List of all debts, including creditor names, addresses and balances",
+      "List of property, vehicles and their approximate values",
+      "Bank and investment account statements",
+      "Certificate from an approved credit counseling course"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between Chapter 7 and Chapter 13?",
+        "answer": "Chapter 7 liquidates non-exempt assets and discharges most unsecured debts, usually in a few months. Chapter 13 sets up a three to five year repayment plan for people with regular income, often to save a home from foreclosure. The right choice depends on your income, assets and goals, and is best decided with an attorney or credit counselor."
+      },
+      {
+        "question": "What is the means test?",
+        "answer": "The means test compares your average household income over the six months before filing with the median income in your state. If you earn below the median you generally qualify for Chapter 7. If you earn more, the test looks at your allowed expenses to determine whether you have enough disposable income to repay some debts."
+      },
+      {
+        "question": "Will I lose my home or car?",
+        "answer": "Exemption laws protect certain property, and they differ between states. Many people who file Chapter 7 keep their home and vehicle if they are current on payments and the equity is protected by an exemption. This is a question to confirm with an attorney in your state."
+      },
+      {
+        "question": "Do I have to take a course?",
+        "answer": "Yes. You must complete a credit counseling course before you file and a debtor education course before your debts are discharged. Both can be done online, and we include the deadlines in your checklist."
+      },
+      {
+        "question": "Can I file without an attorney?",
+        "answer": "Many people do, and the court must accept your filing. Preparing the paperwork correctly is the hard part, which is exactly what we help with. If your case is complicated, we will recommend that you speak with an attorney."
+      }
+    ],
+    "isActive": true,
+    "sortOrder": 3,
+    "metaDescription": "Chapter 7 and Chapter 13 bankruptcy paperwork prepared by document specialists. Complete schedules, means test and filing instructions at a flat price."
+  }
+]
