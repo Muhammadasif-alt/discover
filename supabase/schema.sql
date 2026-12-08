@@ -111,10 +111,10 @@ create table if not exists public.site_content (
 -- ---------------------------------------------------------------------------
 -- Grants (row-level security below decides what each role can actually touch)
 -- ---------------------------------------------------------------------------
-grant usage on schema public to anon, authenticated;
+grant usage on schema public to anon, authenticated, service_role;
 grant select, insert, update, delete on
   public.profiles, public.services, public.posts, public.submissions, public.site_content
-  to anon, authenticated;
+  to anon, authenticated, service_role;
 
 -- ---------------------------------------------------------------------------
 -- Admin check used by every policy
@@ -132,7 +132,7 @@ as $$
   );
 $$;
 
-grant execute on function public.is_admin() to anon, authenticated;
+grant execute on function public.is_admin() to anon, authenticated, service_role;
 
 -- Promote a user to admin by email. Run from the SQL Editor if you created the
 -- admin user in Dashboard → Authentication → Users instead of with the script.
